@@ -1,0 +1,23 @@
+{
+	"required": true,
+	"package": "net.pozzums.reawakened.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"mixins": [
+		"ExampleMixin",
+		"PetrifiedInteractMixin",
+		"PlayerDeathMixin",
+		"PlayerRespawnMixin",
+		"PlayerTickMixin",
+		"ScytheReachMixin",
+		"ServerPlayNetworkHandlerMixin",
+		"SkullBlockEntityMixin"
+	],
+	"client": [
+		"ItemRendererAccessor",
+		"ItemRendererMixin",
+		"ModelLoaderMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

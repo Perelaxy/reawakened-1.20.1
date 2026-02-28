@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "reawakened:soul_essence"
+    },
+    "title": {
+      "text": "A soul?"
+    },
+    "description": {
+      "text": "Obtain Soul Essence."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "get_soul_essence": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "reawakened:soul_essence"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

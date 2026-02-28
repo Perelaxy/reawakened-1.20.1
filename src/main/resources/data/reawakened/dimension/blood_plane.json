@@ -1,0 +1,10 @@
+{
+  "type": "reawakened:blood_plane",
+  "generator": {
+    "type": "reawakened:blood_plane",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "reawakened:blood_plane"
+    }
+  }
+}

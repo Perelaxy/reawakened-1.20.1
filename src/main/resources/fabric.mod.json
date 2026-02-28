@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "reawakened",
+	"version": "${version}",
+	"name": "Reawakened",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Pozzums"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "ARR",
+	"icon": "assets/reawakened/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.pozzums.reawakened.Reawakened"
+		],
+		"fabric-datagen": [
+			"net.pozzums.reawakened.ReawakenedDataGenerator"
+		],
+		"client": [
+			"net.pozzums.reawakened.client.ReawakenedClient"
+		]
+	},
+	"mixins": [
+		"reawakened.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
